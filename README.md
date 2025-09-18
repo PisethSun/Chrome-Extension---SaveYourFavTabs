@@ -37,3 +37,30 @@ Chrome Tabs API
 Practiced capturing the active tab’s URL (tabs[0].url) and saving it into the leads array.
 
 ✅ This project helped me connect JavaScript basics (arrays, loops, functions, events) with practical web features like localStorage and the Chrome Extensions API.
+
+
+## How to Load and Use
+
+Load the extension into Chrome (unpacked)
+
+Open Chrome and go to chrome://extensions/.
+
+Toggle Developer mode (top-right).
+
+Click Load unpacked.
+
+Select your project folder (lead-tracker/).
+
+The extension should appear in the list and its icon will show in the toolbar.
+
+ Test the extension
+
+Click the extension icon to open the popup.
+
+Enter a URL in the input and click Save — it should appear in the list.
+
+Click Save Tab while on any tab — the current tab URL should be saved.
+
+Double-click Delete All to clear saved leads.
+
+Links in the list open in a new tab (target="_blank").
